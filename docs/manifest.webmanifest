@@ -1,0 +1,32 @@
+{
+  "name": "دەخوێنم — پرۆگرامی خوێندنی پۆلی ١٢ زانستی",
+  "short_name": "دەخوێنم",
+  "description": "پلاتفۆرمی گشتگیری خوێندنی پۆلی ١٢ زانستی هەرێمی کوردستان — فیزیا، کیمیا، زیندەزانی، بیرکاری، عەرەبی و ئایین",
+  "lang": "ckb",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0F1028",
+  "theme_color": "#0F1028",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./logos/daxwenm-main.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
